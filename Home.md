@@ -3,7 +3,11 @@ Welcome to the NewYearRain wiki!
 # New Year Rain
 That's an open-source (at the moment) game where you've to catch gifts which fall from the sky.
 
-Quick guide
+## The main rule
+
+Install Java!
+
+[Quick guide](https://github.com/JavaGamesJAR/NewYearRain/wiki/Quick-Guide)
 
 Easy to play - hard to code.
 
